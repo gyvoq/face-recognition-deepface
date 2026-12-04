@@ -1,3 +1,5 @@
+![Banner](banner.png)
+
 # Face Recognition with Python
 
 A simple real-time face recognition project that works with your webcam or your phone camera. Add a photo of someone, run the script, and it tells you who's in front of the camera.
